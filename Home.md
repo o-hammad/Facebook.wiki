@@ -1,7 +1,9 @@
 Welcome to the Facebook wiki!
-
 # Facebook Proposal
-
 Link Placeholder
-
-## [Features](https://github.com/o-hammad/Facebook/wiki/Features)
+## Table of Contents
+### [1. Features List](https://github.com/o-hammad/Facebook/wiki/Features)
+### 2. Database Schema
+### 3. Sample State
+### 4. Frontend Routes and Components
+### 5. Backend Routes
