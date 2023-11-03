@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## Users
+## Users Table
 | Column Name      | Data Type | Details                   |
 |------------------|-----------|---------------------------|
 | :id              | bigint    | not null, primary key     |
@@ -15,4 +15,4 @@
 + index on :email, unique: true
 + index on :session_token, unique: true
 
-## Posts
+## Posts Table
