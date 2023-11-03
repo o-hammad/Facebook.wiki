@@ -11,11 +11,11 @@ Created user authentication allowing users to:
 + Users can view their own profile page or that of their friends
 + Users can update their profile pages (wall, cover photo, profile pic, etc.)
 + Users can delete their profile
-## 4. Feature 2: Comments/Posting on each others' walls - CRUD (04/17/2023 - 1 Day)
-+ Users can create a comment on their freinds' walls
-+ Users comments will be viewable on their friends walls
-+ Users can update their comments
-+ Users can delete their comments
+## 4. Feature 2: Posting on each others' walls - CRUD (04/17/2023 - 1 Day)
++ Users can create a post on their friends' walls
++ Users posts will be viewable on their friends walls
++ Users can update their posts
++ Users can delete their posts
 ## 5. Feature 3: Friending - CRUD (04/20/2023 - 1 Day)
 + Users can friend other users which adds them to their friends list
 + Users can view their friends list on their profile page
