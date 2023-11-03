@@ -1,4 +1,4 @@
-#Features List
+# Features List
 ## Hosting on Heroku
 ## User Authentication
 ## Feature 1: Profiles - CRUD
