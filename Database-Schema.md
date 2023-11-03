@@ -40,3 +40,7 @@
 | :friend_two | bigint    | not null, indexed, foreign_key |
 | :created_at | datetime  | not null                       |
 | :updated_at | datetime  | not null                       |
+
++ index on [:friend_one, :friend_two], unique: true
++ :friend_one references users
++ :friend_two references users
