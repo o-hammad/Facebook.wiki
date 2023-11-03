@@ -1,5 +1,6 @@
 Facebook is a social media website that allows users to sign up and create profiles.  Once signed up, users can "friend" other users allowing them to comment/post on each others walls.  It will also give them access to a News Feed containing posts.
 
+# Main Features Lists
 ## 1. Hosting on Heroku (04/10/2023)
 + Setup hosting the website publicly on Heroku
 ## 2. User Authentication (04/13/2023 - 2 Days)
