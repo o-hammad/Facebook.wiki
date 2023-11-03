@@ -18,16 +18,25 @@
 + has_many :rcvd_posts, inverse_of: postee
 
 ## Posts Table
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| :id         | bigint    | not null, primary key |
-| :poster_id  | bigint    | not null              |
-| :postee_id  | bigint    | not null              |
-| :body       | text      | not null              |
-| :created_at | datetime  | not null              |
-| :updated_at | datetime  | not null              |
+| Column Name | Data Type | Details                 |
+|-------------|-----------|-------------------------|
+| :id         | bigint    | not null, primary key   |
+| :poster_id  | bigint    | not null, foreign_key   |
+| :postee_id  | bigint    | not null, foreign_key   |
+| :body       | text      | not null                |
+| :created_at | datetime  | not null                |
+| :updated_at | datetime  | not null                |
 
++ poster_id references users
++ postee_id references users
 + belongs_to :poster, inverse_of: :sent_posts
 + belongs_to :postee, inverse_of: :rcvd_posts
 
-## 
+## Friends Table
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| :id         | bigint    | not null, primary key          |
+| :friend_one | bigint    | not null, indexed, foreign_key |
+| :friend_two | bigint    | not null, indexed, foreign_key |
+| :created_at | datetime  | not null                       |
+| :updated_at | datetime  | not null                       |
