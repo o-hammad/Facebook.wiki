@@ -16,8 +16,8 @@
   friends: {
    1: {
     id: 1
-    friend1: 1
-    friend2: 2
+    friendOne: 1
+    friendTwo: 2
    }
   },
   posts: {
