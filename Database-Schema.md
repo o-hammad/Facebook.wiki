@@ -16,6 +16,7 @@
 + index on :session_token, unique: true
 + has_many :sent_posts, inverse_of: :poster
 + has_many :rcvd_posts, inverse_of: postee
++ has_many :friends, will create a custom query to look for userId in friend_one and friend_two columns
 
 ## Posts Table
 | Column Name | Data Type | Details                 |
