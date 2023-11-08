@@ -12,8 +12,8 @@
 | :updated_at      | datetime  | not null                  |
 
 + index on `:username`, unique: true
-+ index on :email, unique: true
-+ index on :session_token, unique: true
++ index on `:email`, unique: true
++ index on `:session_token`, unique: true
 + has_many :sent_posts, inverse_of: :poster
 + has_many :rcvd_posts, inverse_of: postee
 + has_many :friends, will create a custom query to look for userId in friend_one and friend_two columns
@@ -43,5 +43,5 @@
 | :updated_at | datetime  | not null                       |
 
 + index on [:friend_one, :friend_two], unique: true
-+ :friend_one references users
-+ :friend_two references users
++ `:friend_one` references users
++ `:friend_two` references users
