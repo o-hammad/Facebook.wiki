@@ -1,9 +1,12 @@
 - `/`
   - `SessionForm`
   - Sign Up Modal
-- `users/:userId`
+- `/users/:userId`
   - `UserProfile`
   - `PostsIndex`
     - `PostIndexItem`
   - `FriendsIndex`
     - `FriendsIndexItem`
+- `/newsfeed`
+  - `PostsIndex`
+    - `PostIndexItem`
