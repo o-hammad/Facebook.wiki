@@ -1,12 +1,13 @@
 - `/`
-  - `SessionForm`
+  - `SessionForm` Componenent
   - Sign Up Modal
 - `/users/:userId`
-  - `UserProfile`
-  - `PostsIndex`
-    - `PostIndexItem`
-  - `FriendsIndex`
-    - `FriendsIndexItem`
+  - `UserProfile` Component
+  - `PostsIndex` Component
+    - `PostIndexItem` Componenet
+  - `FriendsIndex` Component
+    - `FriendsIndexItem`  Component
 - `/newsfeed`
-  - `PostsIndex`
-    - `PostIndexItem`
+  - `NewsFeed` Component
+  - `PostsIndex` Component
+    - `PostIndexItem` Component
