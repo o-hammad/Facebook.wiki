@@ -4,6 +4,6 @@
 - `users/:userId`
   - `UserProfile`
   - `PostsIndex`
-    -'PostIndexItem`
+    - `PostIndexItem`
   - `FriendsIndex`
     - `FriendsIndexItem`
