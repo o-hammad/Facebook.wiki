@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## Users Table
+## `users` Table
 | `column_name`    |`data_type`| `details`                 |
 |------------------|-----------|---------------------------|
 | :id              | bigint    | not null, primary key     |
@@ -18,7 +18,7 @@
 + has_many :rcvd_posts, inverse_of: postee
 + has_many :friends, will create a custom query to look for userId in friend_one and friend_two columns
 
-## Posts Table
+## `posts` Table
 |`column_name`|`data_type`| `details`               |
 |-------------|-----------|-------------------------|
 | :id         | bigint    | not null, primary key   |
@@ -33,7 +33,7 @@
 + belongs_to :poster, inverse_of: :sent_posts
 + belongs_to :postee, inverse_of: :rcvd_posts
 
-## Friends Table
+## `friends` Table
 |`column_name`|`data_type`| `details`                      |
 |-------------|-----------|--------------------------------|
 | :id         | bigint    | not null, primary key          |
