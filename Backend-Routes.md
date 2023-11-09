@@ -18,11 +18,11 @@
 
   - `GET api/posts` - gets posts for a certain user (both poster and postee)
   - `POST api/posts` - creates a post
-  - `PATCH api/posts/:id` - updates a post using the postId
-  - `DELETE api/posts/:id` - deletes a post
+  - `PATCH api/posts/:post_id` - updates a post using the postId
+  - `DELETE api/posts/:post_id` - deletes a post
 
 # `friends`
 
   - `GET api/friends` - gets all the friends for a specified user
   - `POST api/friends` - creates a friendship
-  - `DELETE api/friends/:freindId` - deletes a friendship
+  - `DELETE api/friends/:freind_id` - deletes a friendship
