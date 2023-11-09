@@ -1,7 +1,7 @@
 # Postgres Database Schema
 
 ## Users Table
-| Column Name      | Data Type | Details                   |
+| `column_name`    |`data_type`| `details`                 |
 |------------------|-----------|---------------------------|
 | :id              | bigint    | not null, primary key     |
 | :username        | string    | not null, indexed, unique |
@@ -19,7 +19,7 @@
 + has_many :friends, will create a custom query to look for userId in friend_one and friend_two columns
 
 ## Posts Table
-| Column Name | Data Type | Details                 |
+|`column_name`|`data_type`| `details`               |
 |-------------|-----------|-------------------------|
 | :id         | bigint    | not null, primary key   |
 | :poster_id  | bigint    | not null, foreign_key   |
@@ -34,7 +34,7 @@
 + belongs_to :postee, inverse_of: :rcvd_posts
 
 ## Friends Table
-| Column Name | Data Type | Details                        |
+|`column_name`|`data_type`| `details`                      |
 |-------------|-----------|--------------------------------|
 | :id         | bigint    | not null, primary key          |
 | :friend_one | bigint    | not null, indexed, foreign_key |
