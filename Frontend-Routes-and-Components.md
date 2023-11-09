@@ -1,3 +1,9 @@
 - `/`
-  - Test
-- Test
+  - `SessionForm`
+  - Sign Up Modal
+- `users/:userId`
+  - `UserProfile`
+  - `PostsIndex`
+    -'PostIndexItem`
+  - `FriendsIndex`
+    - `FriendsIndexItem`
