@@ -18,7 +18,7 @@
 
   - `GET api/posts` - gets posts for a certain user (both poster and postee)
   - `POST api/posts` - creates a post
-  - `PATCH api/posts/:id - updates a post using the postId
+  - `PATCH api/posts/:id` - updates a post using the postId
   - `DELETE api/posts/:id` - deletes a post
 
 # `friends`
